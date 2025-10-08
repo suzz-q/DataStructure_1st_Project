@@ -12,8 +12,8 @@ public:
 	TitleBST();
 	~TitleBST();
 
-	void insert();
-	void search();
+	void insert(MusicQueueNode insertNode);
+	TitleBSTNode* search(string title);
 	void print();
 	void delete_node();
 };

@@ -30,4 +30,6 @@ public:
 	void DELETE();
 	void EXIT();
 
+	void ErrorCode(int code);
+
 };

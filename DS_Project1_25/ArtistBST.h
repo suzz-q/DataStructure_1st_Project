@@ -13,8 +13,8 @@ public:
 	ArtistBST();
 	~ArtistBST();
 
-	void insert();
-	void search();
+	void insert(MusicQueueNode insertNode);
+	ArtistBSTNode* search(string artist);
 	void print();
 	void delete_node();
 

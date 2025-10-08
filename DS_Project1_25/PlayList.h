@@ -1,5 +1,8 @@
 #pragma once
 #include "PlayListNode.h"
+#include <string>
+#include <cstring>
+
 
 class PlayList {
 private:
@@ -7,7 +10,7 @@ private:
 	PlayListNode* cursor;
 	int count;
 	int time;
-	string data;
+	
 
 public:
 	PlayList() {}
