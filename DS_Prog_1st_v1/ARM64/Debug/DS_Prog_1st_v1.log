@@ -1,0 +1,44 @@
+﻿  ArtistBST.cpp
+  main.cpp
+  Manager.cpp
+  MusicQueue.cpp
+  PlayList.cpp
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayListNode.h(6,9): error C3646: 'artist': 알 수 없는 재정의 지정자입니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayListNode.h(6,2): error C4430: 형식 지정자가 없습니다. int로 가정합니다. 참고: C++에서는 기본 int를 지원하지 않습니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayListNode.h(7,9): error C3646: 'title': 알 수 없는 재정의 지정자입니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayListNode.h(7,2): error C4430: 형식 지정자가 없습니다. int로 가정합니다. 참고: C++에서는 기본 int를 지원하지 않습니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(23,9): error C3646: 'print': 알 수 없는 재정의 지정자입니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(23,14): error C2059: 구문 오류: '('
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(23,16): error C2238: ';' 앞에 예기치 않은 토큰이 있습니다.
+  (소스 파일 '../../../../../../suzz/DS_Proj/DataStructure_1st_Project/DS_Project1_25/PlayList.cpp'을(를) 컴파일하는 중)
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(4,11): error C2084: 'PlayList::PlayList(void)' 함수에 이미 본문이 있습니다.
+      C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(16,2):
+      'PlayList::PlayList'의 이전 정의를 참조하십시오.
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(8,12): error C2084: 'PlayList::~PlayList(void)' 함수에 이미 본문이 있습니다.
+      C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(17,3):
+      'PlayList::~PlayList'의 이전 정의를 참조하십시오.
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(32,18): error C2039: 'print': 'PlayList'의 멤버가 아닙니다.
+      C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.h(7,7):
+      'PlayList' 선언을 참조하십시오.
+  
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(32,1): error C4430: 형식 지정자가 없습니다. int로 가정합니다. 참고: C++에서는 기본 int를 지원하지 않습니다.
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(32,18): error C2146: 구문 오류: ';'이(가) 'print' 식별자 앞에 없습니다.
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(32,26): error C2143: 구문 오류: ';'이(가) '{' 앞에 없습니다.
+C:\suzz\DS_Proj\DataStructure_1st_Project\DS_Project1_25\PlayList.cpp(32,26): error C2447: '{': 함수 헤더가 없습니다. 이전 스타일의 형식 목록입니까?
+  TitleBST.cpp
+  코드를 생성하고 있습니다...

@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cjdgk\\source\\repos\\DS_Prog_1st_v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueueNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBSTNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBSTNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayListNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65409C44-7E3C-4005-A178-486C14151F16}|DS_Prog_1st_v1\\DS_Prog_1st_v1.vcxproj|C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 165,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MusicQueueNode.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueueNode.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueueNode.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueueNode.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueueNode.h",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T20:33:19.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manager.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.cpp",
+              "ViewState": "AgIAANkBAAAAAAAAAAAAAOEBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T19:36:41.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TitleBST.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.cpp",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T16:57:30.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayList.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T16:57:26.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ArtistBSTNode.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBSTNode.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBSTNode.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBSTNode.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBSTNode.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-08T19:35:59.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ArtistBST.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T16:57:21.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TitleBSTNode.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBSTNode.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBSTNode.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBSTNode.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBSTNode.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T19:50:20.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MusicQueue.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueue.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueue.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueue.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\MusicQueue.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-09T20:15:21.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlayListNode.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayListNode.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayListNode.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayListNode.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayListNode.h",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T20:03:08.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\main.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\main.cpp",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\main.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-09T20:04:15.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Manager.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\Manager.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T16:36:03.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ArtistBST.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\ArtistBST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-08T19:36:00.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayList.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\PlayList.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T20:03:17.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TitleBST.h",
+              "DocumentMoniker": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.h",
+              "ToolTip": "C:\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\suzz\\DS_Proj\\DataStructure_1st_Project\\DS_Project1_25\\TitleBST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-09T19:49:06.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
